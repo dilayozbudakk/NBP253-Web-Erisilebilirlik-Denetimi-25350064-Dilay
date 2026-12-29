@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>WCAG 2.2 Çözüm 10 - Pegasus Klavye Erişimi Olmayan Kaydırılabilir Alan</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 20px;
+            }
+            .content-widget-show-scroll-bar {
+                width: 300px;
+                height: 120px;
+                overflow-y: auto;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+                padding: 12px;
+                margin-bottom: 16px;
+            }
+            .content-widget-show-scroll-bar:focus {
+                outline: 3px solid #f2b705;
+                outline-offset: 2px;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- HATALI YAPI (Mevcut Durum - axe DevTools: Scrollable region must have keyboard access) -->
+  <p><strong>Hatalı (Klavye ile odaklanılamıyor):</strong></p>
+  <div class="zone-section__col__12 content-widget-show-scroll-bar" data-page-widget-id="9c09e050-cdd8-4635-8e46-4dc2901e3bb4">
+    <p>Kampanya 1: Yurt içi uçuşlarda indirim fırsatı.</p>
+    <p>Kampanya 2: Avrupa hatlarında avantajlı biletler.</p>
+    <p>Kampanya 3: BolPuan kazandıran özel uçuşlar.</p>
+    <p>Kampanya 4: Erken rezervasyon fırsatları.</p>
+  </div>
+
+  <hr>
+
+  <!-- DÜZELTİLMİŞ ERİŞİLEBİLİR YAPI (tabindex="0", role="region" ve aria-label eklendi) -->
+  <p><strong>Düzeltilmiş (WCAG 2.1.1 Uyumlu - Tab ile odaklanıp yön tuşlarıyla kaydırılabilir):</strong></p>
+  <div class="zone-section__col__12 content-widget-show-scroll-bar" data-page-widget-id="9c09e050-cdd8-4635-8e46-4dc2901e3bb4" tabindex="0" role="region" aria-label="Pegasus kampanyaları kaydırılabilir alanı">
+    <p>Kampanya 1: Yurt içi uçuşlarda indirim fırsatı.</p>
+    <p>Kampanya 2: Avrupa hatlarında avantajlı biletler.</p>
+    <p>Kampanya 3: BolPuan kazandıran özel uçuşlar.</p>
+    <p>Kampanya 4: Erken rezervasyon fırsatları.</p>
+  </div>
+
+</body>
+</html>
+    </body>
+</html>

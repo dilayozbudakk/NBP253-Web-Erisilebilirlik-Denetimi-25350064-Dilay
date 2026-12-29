@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>WCAG 2.2 Çözüm 06 - Ankara Üniversitesi Anlamsız Bağlantı</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 20px;
+            }
+            .topbar-action-btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                background-color: #1c2d41;
+                color: #ffffff;
+                border-radius: 50%;
+                text-decoration: none;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- HATALI YAPI (Mevcut Durum - axe DevTools: Links must have discernible text) -->
+        <p><strong>Hatalı (Erişilebilir adı yok):</strong></p>
+        <a href="javascript:void(0);" class="topbar-action-btn">
+        <i class="fa fa-search">🔍</i>
+        </a>
+
+        <hr>
+
+        <!-- DÜZELTİLMİŞ ERİŞİLEBİLİR YAPI (aria-label eklendi, ikon aria-hidden="true" yapıldı) -->
+        <p><strong>Düzeltilmiş (WCAG 2.4.4 / 4.1.2 Uyumlu):</strong></p>
+        <a href="#arama" class="topbar-action-btn" aria-label="Site içi arama">
+        <i class="fa fa-search" aria-hidden="true">🔍</i>
+        </a>
+    </body>
+</html>

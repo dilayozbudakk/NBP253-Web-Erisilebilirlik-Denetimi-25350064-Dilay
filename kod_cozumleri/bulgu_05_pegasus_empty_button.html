@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>WCAG 2.2 Çözüm 05 - Pegasus Boş Buton</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 20;
+            }
+            .passenger-box {
+                display: inline-flex;
+                align-items: center;
+                gap: 12px;
+                padding: 10px 16px;
+                border: 1px solid #ddd;
+                border-radius: 6px;
+                margin-bottom: 12px;
+            }
+            .btn {
+                width: 32px;
+                height: 32px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                border: 1px solid #ccc;
+                border-radius: 50%;
+                background-color: #fff;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- HATALI YAPI -->
+    <div class="passenger-box">
+    <span>Çocuk Yolcu: 0</span>
+    <button type="button" class="btn">
+        <button type="button" class="PassengerSelect__box__amount__btn tstnm_fly_search_tab_1_passenger_child_minus js-passenger-btn-decrement" disabled="true">
+        <img src="/assets/img/search/minus.svg" width="24" height="24" loading="lazy" alt="">
+        </button>
+    </div>
+
+    <hr>
+
+    <!-- DÜZELTİLMİŞ YAPI -->
+    <div class="passenger-box">
+    <span>Çocuk Yolcu: 0</span>
+        <button type="button" class="btn" aria-label="Çocuk yolcu sayısını azalt">
+      <img src="/assets/img/search/minus.svg" width="24" height="24" loading="lazy" alt="" aria-hidden="true">
+        </button>
+    </div>
+    </body>
+</html>

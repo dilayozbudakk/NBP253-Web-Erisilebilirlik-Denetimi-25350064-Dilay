@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>WCAG 2.2 Çözüm 07 - e-Devlet Label in Name</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 20px;
+            }
+            .mygov {
+                display: inline-flex;
+                padding: 10px 16px;
+                background-color: #0b4f8a;
+                color: #ffffff;
+                text-decoration: none;
+                border-radius: 6px;
+                font-weight: bold;
+            }
+            .sr-only {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                padding: 0px;
+                margin: -1px;
+                overflow: hidden;
+                clip: rect(0,0,0,0);
+                white-space: nowrap;
+                border: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- HATALI YAPI (Mevcut Durum - axe DevTools: WCAG 2.5.3 Label in Name ihlali) -->
+        <p id="my_gov_title">Kardeş Ülke Dijital Portalı</p>
+        <a href="https://my.gov/" target="_blank" class="mygov" aria-labelledby="my_gov_title">
+            myGov - Azerbaycan
+        </a>
+
+        <hr>
+
+        <!-- DÜZELTİLMİŞ ERİŞİLEBİLİR YAPI (Görünür metin doğrudan erişilebilir adın içinde) -->
+        <a href="https://my.gov.az" target="_blank" rel="noopener noreferrer" class="mygov">
+            myGov - Azerbaycan <span class="sr-only">(yeni sekmede açılır)</span>
+        </a>
+    </body>
+</html>

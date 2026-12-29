@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>WCAG 2.2 Çözüm 04 - TRT Haber Eksik Alt Metin</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+        }
+        .weater-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+    </style>
+    </head>
+    <body>
+        <!-- HATALI YAPI-->
+        <div class="weater-box">
+            <span>Adana 14°C</span>
+            <img src="https://trthaberstatic.cdn.wp.trt.com.tr/static/images/top-menu-weather-down-arrow.svg" id="topMenuWeatherArrow" class="arrow" width="20" height="20">
+        </div>
+
+        <hr>
+        
+        <!-- DÜZELTİLMİŞ YAPI -->
+        <div class="weater-box">
+            <span>Adana 14°C</span>
+            <img src="https://trthaberstatic.cdn.wp.trt.com.tr/static/images/top-menu-weather-down-arrow.svg" id="topMenuWeatherArrow" class="arrow" width="20" height="20" alt="" aria-hidden="true">
+        </div>
+    </body>
+</html>
